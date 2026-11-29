@@ -1,6 +1,6 @@
 # Installation and acceptance procedure
 
-**Pending owner approval.** Target Ubuntu Studio x86-64, on a Valeton GP-200 with owner-reported stock firmware V1.8.2. Candidate release is [VLTN Tone Studio v1.0.0](https://github.com/grzmol/VLTN-Tone-Studio/releases/tag/v1.0.0).
+**Deferred hardware acceptance.** For the currently authorized owner run, follow the [GP1A/GP1B offline-only checklist](GP1A-GP1B-linux-release.md#owner-offline-acceptance-checklist). Target Ubuntu Studio x86-64, on a Valeton GP-200 with owner-reported stock firmware V1.8.2. Candidate release is [VLTN Tone Studio v1.0.0](https://github.com/grzmol/VLTN-Tone-Studio/releases/tag/v1.0.0).
 
 1. Record the operating system release, exact pedal model, firmware, USB mode and candidate package SHA-256. Install the amd64 DEB or run the x86-64 AppImage. Keep the GP-200 disconnected for local startup, preset import/export, display scaling and offline checks. Use the simulator for timeouts and interrupted writes.
 2. After approval for connection, preserve an independent preset backup and the original IR/NAM files. Use one editor in Normal USB mode. Check model, firmware and current slot, then read and validate all 256 backup slots. Stop on mismatched identity or state. If technically enforced read-only operation is required, establish it before attaching the pedal.

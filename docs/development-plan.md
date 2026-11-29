@@ -1,6 +1,6 @@
 # Development plan
 
-GP0 is complete. GP1 awaits owner review. The owner's stock GP-200 currently runs V1.8.2, as reported by the owner. The feasibility report records the evidence available at GP0.
+GP0 is accepted. GP1A/GP1B cover the upstream Linux release and offline acceptance only. Owner installation and offline acceptance are pending. See the [release findings and checklist](GP1A-GP1B-linux-release.md). Physical-device acceptance remains outside this authorization. The owner's stock GP-200 currently runs V1.8.2, as reported by the owner. The feasibility report records the evidence available at GP0.
 
 1. Agree on the required editor workflows and the level of enforced read-only protection before first connection.
 2. If approved, use the pinned VLTN Tone Studio release and follow the [acceptance procedure](acceptance.md) on Ubuntu Studio x86-64.
